@@ -5,6 +5,8 @@ title: Introduction
 
 What do I do with my life...
 
+![skibidi](/images/Figure1.png)
+
 ---
 
 This demo site was last updated {{ site.time | date: "%B %d, %Y" }}.
