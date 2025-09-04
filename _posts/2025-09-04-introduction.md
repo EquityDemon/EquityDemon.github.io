@@ -3,7 +3,7 @@ layout: post
 title: Introduction
 ---
 
-This is some random introduction post for hashim
+What do I do with my life...
 
 ---
 
