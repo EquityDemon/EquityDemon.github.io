@@ -2,8 +2,7 @@
 layout: post
 title: DCF Valuation Tool Project Report (AAPL)
 ---
-## Header 1
-Executive Summary
+## Executive Summary
 This project demonstrates the development and implementation of a Discounted Cash Flow (DCF) Valuation model using Python. The tool analyses Apple Inc. (AAPL) as a case study, providing automated financial data extraction, valuation calculations and senstivity analysis to determine the instrisic value of the stock.
 
 What do I do with my life...
