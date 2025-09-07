@@ -3,7 +3,7 @@ layout: page
 title: About
 ---
 
-# About Me
+
 
 Hey, I'm Hashim - Accounting & Finance student at LSE.
 
